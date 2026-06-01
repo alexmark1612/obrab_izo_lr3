@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "LsaiOVfS83SItsOMVrOkjcxjQP+XiIwvcgTmIpRC4RjVkkknj4al9xGGcpCw/uIWAlRjdlMmbnIDXM4k6BH5vQ==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\alexm\\projects\\stsoi\\lab3\\ImageBinarizationLab\\ImageBinarizationLab.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\alexm\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.8\\microsoft.win32.systemevents.10.0.8.nupkg.sha512",
+    "C:\\Users\\alexm\\.nuget\\packages\\system.drawing.common\\10.0.8\\system.drawing.common.10.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
